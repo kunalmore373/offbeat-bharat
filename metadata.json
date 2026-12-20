@@ -1,0 +1,6 @@
+{
+  "name": "Offbeat Bharat",
+  "description": "AI-powered conversational and multilingual travel discovery platform for India's hidden gems with RAG citations, authenticity scoring, interactive maps, and a continuous scraping pipeline.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

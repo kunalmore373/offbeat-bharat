@@ -1,0 +1,17 @@
+node_modules/
+build/
+dist/
+coverage/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.aistudio/
+data/*.index
+data/offbeat_store.json
+server.js
+.DS_Store
+*.log
+.env*
+!.env.example
